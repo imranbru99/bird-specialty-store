@@ -248,5 +248,7 @@ Staff: floor and boarding shift updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
